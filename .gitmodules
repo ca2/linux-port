@@ -7,7 +7,7 @@
 [submodule "imaging"]
 	path = imaging
 	url = ../port-imaging
-	branch = main
+	branch = codex/portable-linux-freeimage
 [submodule "user-generation1"]
 	path = user-generation1
 	url = ../../cpp-port/user-generation1
@@ -16,3 +16,7 @@
 	path = audio
 	url = ../port-audio
 	branch = main
+[submodule "graphics"]
+	path = graphics
+	url = git@github.com:cpp-port/linux-port-graphics.git
+	branch = codex/portable-linux-graphics

@@ -17,7 +17,9 @@ endif()
 
 
 
-if(${USE_PORT_FREEIMAGE})
+if(CA2_PORTABLE_LINUX)
+    add_subdirectory(external)
+elseif(${USE_PORT_FREEIMAGE})
 
     add_subdirectory(imaging)
 

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.17)
+project(ca2_external LANGUAGES C CXX)
+add_subdirectory(../graphics/cairo cairo)
+add_subdirectory(../imaging/freeimage freeimage)
+add_custom_target(port_external_build DEPENDS cairo_build freeimage_build)
