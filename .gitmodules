@@ -1,6 +1,7 @@
 [submodule "base"]
 	path = base
-	url = ../linux-port-base
+	url = https://github.com/cpp-port/linux-port-base.git
+	branch = main
 [submodule "common"]
 	path = common
 	url = ../common-port
