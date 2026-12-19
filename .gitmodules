@@ -1,13 +1,10 @@
 [submodule "base"]
 	path = base
-	url = ../linux-port-base
+	url = https://github.com/cpp-port/linux-port-base.git
+	branch = main
 [submodule "common"]
 	path = common
 	url = ../common-port
-[submodule "imaging"]
-	path = imaging
-	url = ../port-imaging
-	branch = main
 [submodule "user-generation1"]
 	path = user-generation1
 	url = ../../cpp-port/user-generation1
@@ -16,7 +13,7 @@
 	path = audio
 	url = ../port-audio
 	branch = main
-[submodule "graphics"]
-	path = graphics
-	url = ../../cpp-port/linux-port-graphics
-	branch = codex/portable-linux-graphics
+[submodule "multimedia"]
+	path = multimedia
+	url = https://github.com/cpp-port/linux-port-multimedia.git
+	branch = main

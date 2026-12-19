@@ -4,7 +4,7 @@ project(port)
 
 if(INCLUDE_AUDIO)
 
-    add_subdirectory(base/id3lib)
+    add_subdirectory(multimedia/id3lib)
 
 endif()
 
