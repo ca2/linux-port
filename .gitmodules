@@ -18,3 +18,11 @@
 	path = multimedia
 	url = ../../cpp-port/linux-port-multimedia
 	branch = main
+[submodule "graphics"]
+	path = graphics
+	url = ../../cpp-port/linux-port-graphics
+	branch = main
+[submodule "imaging"]
+	path = imaging
+	url = ../../cpp-port/port-imaging
+	branch = main
