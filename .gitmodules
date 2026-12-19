@@ -1,19 +1,20 @@
-[submodule "base"]
-	path = base
-	url = https://github.com/cpp-port/linux-port-base.git
-	branch = main
-[submodule "common"]
-	path = common
-	url = ../common-port
-[submodule "user-generation1"]
-	path = user-generation1
-	url = ../../cpp-port/user-generation1
-	branch = main
 [submodule "audio"]
 	path = audio
 	url = ../port-audio
 	branch = main
+[submodule "base"]
+	path = base
+	url = ../../cpp-port/linux-port-base
+	branch = main
+[submodule "common"]
+	path = common
+	url = ../port-commont
+	branch = main
+[submodule "user-generation1"]
+	path = user-generation1
+	url = ../../cpp-port/user-generation1
+	branch = main
 [submodule "multimedia"]
 	path = multimedia
-	url = https://github.com/cpp-port/linux-port-multimedia.git
+	url = ../../cpp-port/linux-port-multimedia
 	branch = main
