@@ -17,3 +17,7 @@
 	path = graphics
 	url = ../../cpp-port/linux-port-graphics
 	branch = codex/portable-linux-graphics
+[submodule "multimedia"]
+	path = multimedia
+	url = https://github.com/cpp-port/linux-port-multimedia.git
+	branch = main

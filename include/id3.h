@@ -1,1 +1,1 @@
-../base/id3lib/include/id3.h
+../multimedia/id3lib/include/id3.h
