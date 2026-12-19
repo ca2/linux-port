@@ -8,15 +8,7 @@
 	branch = main
 [submodule "common"]
 	path = common
-	url = ../port-commont
-	branch = main
-[submodule "user-generation1"]
-	path = user-generation1
-	url = ../../cpp-port/user-generation1
-	branch = main
-[submodule "multimedia"]
-	path = multimedia
-	url = ../../cpp-port/linux-port-multimedia
+	url = ../port-common
 	branch = main
 [submodule "graphics"]
 	path = graphics
@@ -25,4 +17,12 @@
 [submodule "imaging"]
 	path = imaging
 	url = ../../cpp-port/port-imaging
+	branch = main
+[submodule "multimedia"]
+	path = multimedia
+	url = ../../cpp-port/linux-port-multimedia
+	branch = main
+[submodule "user-generation1"]
+	path = user-generation1
+	url = ../../cpp-port/user-generation1
 	branch = main
