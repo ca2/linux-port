@@ -9,11 +9,22 @@ if(INCLUDE_AUDIO)
 endif()
 
 
-if(NOT ${HAS_SYSTEM_UNAC})
+if(NOT ${HAS_SYSTEM_UNAC} OR ${LINUX_BASELINE_BUILD})
 
+    if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND LINUX_BASELINE_BUILD)
+        set(UNAC_USE_SYSTEM OFF)
+    endif()
     add_subdirectory(base/unac)
 
 endif()
+
+
+#if(${LINUX_BASELINE_BUILD})
+#
+#    add_subdirectory(base/zlib)
+#
+#endif()
+#
 
 
 
