@@ -26,3 +26,7 @@
 	path = user-generation1
 	url = ../../cpp-port/user-generation1
 	branch = main
+[submodule "graphics3d"]
+	path = graphics3d
+	url = ../../cpp-port/linux-lowland-port-graphics3d
+	branch = main
