@@ -9,6 +9,20 @@ if(INCLUDE_AUDIO)
 endif()
 
 
+if(INCLUDE_GPU)
+
+    add_subdirectory(graphics3d/glad)
+    if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND LINUX_BASELINE_BUILD)
+        get_filename_component(ca2_default_external_build_root
+            "${CMAKE_CURRENT_SOURCE_DIR}/../../operating_system/external_build" ABSOLUTE)
+        set(EXTERNAL_BUILD_ROOT "${ca2_default_external_build_root}" CACHE PATH
+            "Shared external build storage")
+        add_subdirectory(graphics3d/ktx)
+    endif()
+
+endif()
+
+
 if(NOT ${HAS_SYSTEM_UNAC} OR ${LINUX_BASELINE_BUILD})
 
     if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND LINUX_BASELINE_BUILD)
